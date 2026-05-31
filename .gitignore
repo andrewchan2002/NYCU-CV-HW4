@@ -1,0 +1,18 @@
+# Model checkpoints (too large for GitHub, >100 MB)
+**/*.pth
+
+# Prediction outputs
+**/*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX build artefacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
